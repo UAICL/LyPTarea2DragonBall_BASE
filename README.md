@@ -1,8 +1,10 @@
 # Dragon Ball Battle Simulator — Tarea 2
 
+**Integrantes:** Complete nombres de los integrantes
 **Asignatura:** Lenguajes y Paradigmas de Programacion  
 **Universidad:** UAI  
-**Ano:** 3er ano de Ingenieria en Informatica
+
+
 
 ---
 
@@ -283,3 +285,12 @@ mvn compile exec:java
 - Implementa `CharacterMapper.parseKi()` y verifícalo con valores como `"1.5 Billion"`.
 - Deja `BattleService.executeTurn()` para el final; lee bien el Javadoc antes de comenzar.
 - La GUI se actualiza automaticamente cuando tus implementaciones esten correctas.
+
+
+# Importante
+
+Recuerda agregar los archivos correspondientes
+- bitacora_prompt.md
+- contribuciones.md
+
+Tambien recuerda que todos los integrantes del grupo deben estar en el repositorio y todos deben contribuir y realizar, a lo menos, un commit en la tarea. 
