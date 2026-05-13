@@ -1,0 +1,12 @@
+cl.uai.inf.tarea.api
+cl.uai.inf.tarea.app
+cl.uai.inf.tarea.application.mapper
+cl.uai.inf.tarea.domain
+cl.uai.inf.tarea.dto
+cl.uai.inf.tarea.integration.api
+cl.uai.inf.tarea.repository
+cl.uai.inf.tarea.service
+cl.uai.inf.tarea.ui
+cl.uai.inf.tarea.ui.dialog
+cl.uai.inf.tarea.ui.panel
+cl.uai.inf.tarea.util

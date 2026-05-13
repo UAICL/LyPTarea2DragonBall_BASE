@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+             http://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>cl.uai.inf</groupId>
+    <artifactId>dragonball-tarea</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <name>Dragon Ball Tarea (Implementaciones Estudiante)</name>
+    <description>
+        Modulo TAREA: contiene las clases con TODO que los estudiantes deben implementar.
+        Requiere que el JAR del core este instalado en el repositorio Maven local (~/.m2).
+
+        Instalacion del core (solo la primera vez, desde la carpeta donde esta el JAR):
+            mvn install:install-file -Dfile=dragonball-core-1.0-SNAPSHOT.jar \
+                -DgroupId=cl.uai.inf -DartifactId=dragonball-core \
+                -Dversion=1.0-SNAPSHOT -Dpackaging=jar
+
+        Compilar y ejecutar (desde esta carpeta tarea/):
+            mvn compile exec:java
+    </description>
+
+    <properties>
+        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+    <dependencies>
+        <!--
+            JAR del core provisto por el docente.
+            Debe estar instalado en ~/.m2 antes de compilar.
+            Comando de instalacion (solo la primera vez, desde la carpeta core/):
+                mvn install
+        -->
+        <dependency>
+            <groupId>cl.uai.inf</groupId>
+            <artifactId>dragonball-core</artifactId>
+            <version>1.0-SNAPSHOT</version>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <sourceDirectory>src</sourceDirectory>
+        <plugins>
+            <!-- Compilar y ejecutar: mvn compile exec:java -->
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>exec-maven-plugin</artifactId>
+                <version>3.1.0</version>
+                <configuration>
+                    <mainClass>cl.uai.inf.tarea.app.Main</mainClass>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+
+</project>
